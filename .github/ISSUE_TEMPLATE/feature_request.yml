@@ -1,0 +1,27 @@
+name: Feature request
+description: Propose an API addition or a new capability.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read the ground rules in [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) first —
+        proposals adding network I/O, new dependencies, or hand-rolled primitives will be declined.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What can't you do today? Why does it belong in the crypto core rather than the calling application?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Sketch of the API and, if applicable, the relevant spec (RFC / BIP / EIP).
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

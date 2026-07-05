@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/ITSDevelopmentCore/hypervault-crypto/security/advisories/new
+    about: Please report security issues privately, never in public issues.
+  - name: 💬 Questions & discussion
+    url: https://github.com/ITSDevelopmentCore/hypervault-crypto/discussions
+    about: Ask questions and discuss ideas in Discussions.

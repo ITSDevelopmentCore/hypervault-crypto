@@ -1,0 +1,8 @@
+hypervault-crypto
+Copyright 2026 ITS Development
+
+This product includes software developed as part of the Hypervault project
+(https://github.com/ITSDevelopmentCore).
+
+Cryptographic primitives are provided by Bouncy Castle
+(https://www.bouncycastle.org/), licensed under the MIT license.
